@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS — AI-Powered SaaS Platform</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">NX<span>VS</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Get Access</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#portfolio" class="mobile-link">Portfolio</a></li>
+      <li><a href="#testimonials" class="mobile-link">Testimonials</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        <span>System Online — v4.2.1</span>
+      </div>
+      <h1 class="hero-title reveal">
+        The Future of<br />
+        <span class="gradient-text">Intelligence</span><br />
+        Starts Here
+      </h1>
+      <p class="hero-sub reveal">
+        NEXUS is the AI infrastructure platform that lets teams ship faster,
+        scale smarter, and operate with zero compromise. Built for the builders
+        who don't wait.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#contact" class="btn-primary">
+          <span>Start Building Free</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#services" class="btn-ghost">
+          <span>Explore Platform</span>
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-num" data-target="99.9">0</span><span>%</span>
+          <span class="stat-label">Uptime SLA</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="4200">0</span><span>+</span>
+          <span class="stat-label">Teams Worldwide</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="12">0</span><span>ms</span>
+          <span class="stat-label">Avg Latency</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="terminal reveal">
+        <div class="terminal-bar">
+          <span class="t-dot red"></span>
+          <span class="t-dot yellow"></span>
+          <span class="t-dot green"></span>
+          <span class="t-title">nexus — terminal</span>
+        </div>
+        <div class="terminal-body" id="terminalBody"></div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <p class="section-tag reveal">// 001 — About</p>
+          <h2 class="section-title reveal">
+            We Build the<br /><span class="gradient-text">Infrastructure</span><br />You Dream About
+          </h2>
+          <p class="body-text reveal">
+            NEXUS was born from a simple frustration: powerful AI tools
+            shouldn't require a PhD to deploy. We set out to build the
+            platform we always wished existed — one that scales with you
+            from prototype to production without breaking a sweat.
+          </p>
+          <p class="body-text reveal">
+            Today, our infrastructure powers everything from indie startups
+            to Fortune 500 pipelines. One platform. Infinite possibilities.
+          </p>
+          <div class="about-badges reveal">
+            <span class="tag">SOC 2 Type II</span>
+            <span class="tag">ISO 27001</span>
+            <span class="tag">GDPR Ready</span>
+            <span class="tag">HIPAA Compliant</span>
+          </div>
+        </div>
+        <div class="about-right reveal">
+          <div class="about-card">
+            <div class="card-glow"></div>
+            <div class="about-metric">
+              <span class="metric-value">10×</span>
+              <span class="metric-label">Faster deployment vs. legacy tools</span>
+            </div>
+            <div class="about-metric">
+              <span class="metric-value">$2.4M</span>
+              <span class="metric-label">Average savings per enterprise/yr</span>
+            </div>
+            <div class="about-metric">
+              <span class="metric-value">48hrs</span>
+              <span class="metric-label">Average onboarding to production</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag reveal">// 002 — Services</p>
+        <h2 class="section-title reveal">Everything You Need.<br /><span class="gradient-text">Nothing You Don't.</span></h2>
+        <p class="section-sub reveal">Six core pillars engineered to handle the hardest parts of building with AI.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal" data-delay="0">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="3" width="9" height="9" rx="2" stroke="#00f5c4" stroke-width="1.5"/><rect x="16" y="3" width="9" height="9" rx="2" stroke="#00f5c4" stroke-width="1.5"/><rect x="3" y="16" width="9" height="9" rx="2" stroke="#00f5c4" stroke-width="1.5"/><rect x="16" y="16" width="9" height="9" rx="2" stroke="#00f5c4" stroke-width="1.5"/></svg>
+          </div>
+          <h3>AI Orchestration</h3>
+          <p>Route, manage, and chain AI models across any provider with a single unified API layer. Zero lock-in.</p>
+          <span class="service-tag">Core</span>
+        </div>
+        <div class="service-card reveal" data-delay="100">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="10" stroke="#7b61ff" stroke-width="1.5"/><path d="M14 9V14L17 17" stroke="#7b61ff" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Real-Time Inference</h3>
+          <p>Sub-20ms inference at global scale. Auto-scaling GPU clusters spin up in seconds, scale down to zero.</p>
+          <span class="service-tag">Performance</span>
+        </div>
+        <div class="service-card reveal" data-delay="200">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M4 14H24M14 4L24 14L14 24" stroke="#ff6b6b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Vector Data Engine</h3>
+          <p>Store, index, and query billions of embeddings with millisecond retrieval. Semantic search built in.</p>
+          <span class="service-tag">Data</span>
+        </div>
+        <div class="service-card reveal" data-delay="0">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M7 14C7 10.134 10.134 7 14 7C17.866 7 21 10.134 21 14" stroke="#00f5c4" stroke-width="1.5" stroke-linecap="round"/><circle cx="14" cy="20" r="3" stroke="#00f5c4" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Model Fine-Tuning</h3>
+          <p>Fine-tune foundation models on your proprietary data with automated pipelines. Own your intelligence.</p>
+          <span class="service-tag">Training</span>
+        </div>
+        <div class="service-card reveal" data-delay="100">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M4 20L10 14L14 18L20 10L24 14" stroke="#7b61ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Observability Suite</h3>
+          <p>Full-stack AI monitoring: traces, latency heatmaps, cost attribution, and anomaly detection out of the box.</p>
+          <span class="service-tag">Monitoring</span>
+        </div>
+        <div class="service-card reveal" data-delay="200">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="6" y="4" width="16" height="20" rx="2" stroke="#ff6b6b" stroke-width="1.5"/><path d="M10 10H18M10 14H16M10 18H14" stroke="#ff6b6b" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Compliance Vault</h3>
+          <p>Audit logs, PII masking, data residency controls, and SOC 2 reports on demand. Security that ships.</p>
+          <span class="service-tag">Security</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO / CASE STUDIES -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag reveal">// 003 — Portfolio</p>
+        <h2 class="section-title reveal">Proof in<br /><span class="gradient-text">Production</span></h2>
+        <p class="section-sub reveal">Real companies. Real results. Zero fluff.</p>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card large reveal">
+          <div class="portfolio-bg" style="background: linear-gradient(135deg, #0a0e1a 0%, #0d1f3c 100%);">
+            <div class="portfolio-pattern p1"></div>
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-tag">FinTech · AI Fraud Detection</span>
+            <h3>Meridian Bank</h3>
+            <p>Reduced fraud losses by 94% using NEXUS real-time inference pipeline processing 2M transactions/day.</p>
+            <div class="portfolio-result">
+              <span class="result-num">$48M</span>
+              <span class="result-label">Fraud prevented in Year 1</span>
+            </div>
+            <a href="#contact" class="portfolio-link">Read Case Study →</a>
+          </div>
+        </div>
+        <div class="portfolio-card reveal">
+          <div class="portfolio-bg" style="background: linear-gradient(135deg, #0a0e1a 0%, #1a0d2e 100%);">
+            <div class="portfolio-pattern p2"></div>
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-tag">HealthTech · NLP</span>
+            <h3>CareFlow AI</h3>
+            <p>Deployed clinical NLP that cuts physician documentation time by 70%.</p>
+            <div class="portfolio-result">
+              <span class="result-num">70%</span>
+              <span class="result-label">Faster documentation</span>
+            </div>
+            <a href="#contact" class="portfolio-link">Read Case Study →</a>
+          </div>
+        </div>
+        <div class="portfolio-card reveal">
+          <div class="portfolio-bg" style="background: linear-gradient(135deg, #0a0e1a 0%, #1a1a0a 100%);">
+            <div class="portfolio-pattern p3"></div>
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-tag">E-Commerce · Personalization</span>
+            <h3>Kova Retail</h3>
+            <p>Vector search + recommendation engine lifting conversion rate by 3.2× across 50M SKUs.</p>
+            <div class="portfolio-result">
+              <span class="result-num">3.2×</span>
+              <span class="result-label">Conversion rate lift</span>
+            </div>
+            <a href="#contact" class="portfolio-link">Read Case Study →</a>
+          </div>
+        </div>
+        <div class="portfolio-card reveal">
+          <div class="portfolio-bg" style="background: linear-gradient(135deg, #0a0e1a 0%, #0d2e1a 100%);">
+            <div class="portfolio-pattern p4"></div>
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-tag">Logistics · Forecasting</span>
+            <h3>SwiftRoute</h3>
+            <p>AI demand forecasting cuts inventory overstock by 41% across 120 global warehouses.</p>
+            <div class="portfolio-result">
+              <span class="result-num">41%</span>
+              <span class="result-label">Inventory reduction</span>
+            </div>
+            <a href="#contact" class="portfolio-link">Read Case Study →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag reveal">// 004 — Testimonials</p>
+        <h2 class="section-title reveal">Straight From<br /><span class="gradient-text">The Source</span></h2>
+      </div>
+      <div class="testimonials-track-wrapper">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"NEXUS cut our model deployment time from 3 weeks to 4 hours. It's not even close — nothing else on the market comes near this."</p>
+            <div class="t-author">
+              <div class="t-avatar">AK</div>
+              <div>
+                <strong>Ariana Kessler</strong>
+                <span>CTO, Meridian Bank</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"The observability suite alone is worth the price. We finally have full visibility into what our AI is doing in prod. Game changer."</p>
+            <div class="t-author">
+              <div class="t-avatar">MR</div>
+              <div>
+                <strong>Marcus Reed</strong>
+                <span>VP Engineering, CareFlow</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"We evaluated 6 platforms. NEXUS was the only one that didn't make us choose between performance and compliance. Both. Out of the box."</p>
+            <div class="t-author">
+              <div class="t-avatar">SL</div>
+              <div>
+                <strong>Sophie Laurent</strong>
+                <span>Head of AI, Kova Retail</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Fine-tuning our domain model used to require a whole ML team. With NEXUS it's a YAML file and a button. Genuinely insane."</p>
+            <div class="t-author">
+              <div class="t-avatar">DT</div>
+              <div>
+                <strong>Daniel Torres</strong>
+                <span>Lead ML Engineer, SwiftRoute</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Support is unreal. We had a P0 incident at 2am — had a senior engineer on a call in 8 minutes. That's the kind of partner you want."</p>
+            <div class="t-author">
+              <div class="t-avatar">JP</div>
+              <div>
+                <strong>James Park</strong>
+                <span>Founder, Orion Labs</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Migrated from AWS SageMaker in a weekend. No downtime, no data loss, 40% cheaper. The team was shocked it was that painless."</p>
+            <div class="t-author">
+              <div class="t-avatar">NW</div>
+              <div>
+                <strong>Nina Wolff</strong>
+                <span>Principal Architect, VaultOS</span>
+              </div>
+            </div>
+          </div>
+          <!-- Duplicated for infinite scroll -->
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"NEXUS cut our model deployment time from 3 weeks to 4 hours. It's not even close — nothing else on the market comes near this."</p>
+            <div class="t-author">
+              <div class="t-avatar">AK</div>
+              <div>
+                <strong>Ariana Kessler</strong>
+                <span>CTO, Meridian Bank</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"The observability suite alone is worth the price. We finally have full visibility into what our AI is doing in prod. Game changer."</p>
+            <div class="t-author">
+              <div class="t-avatar">MR</div>
+              <div>
+                <strong>Marcus Reed</strong>
+                <span>VP Engineering, CareFlow</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"We evaluated 6 platforms. NEXUS was the only one that didn't make us choose between performance and compliance. Both. Out of the box."</p>
+            <div class="t-author">
+              <div class="t-avatar">SL</div>
+              <div>
+                <strong>Sophie Laurent</strong>
+                <span>Head of AI, Kova Retail</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="hero-orb orb-contact-1"></div>
+    <div class="hero-orb orb-contact-2"></div>
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="section-tag reveal">// 005 — Contact</p>
+          <h2 class="section-title reveal">Ready to<br /><span class="gradient-text">Go Live?</span></h2>
+          <p class="body-text reveal">Tell us about your project and a NEXUS engineer will reach out within 24 hours — no sales pitch, just a real conversation.</p>
+          <div class="contact-info reveal">
+            <div class="contact-item">
+              <span class="contact-icon">✉</span>
+              <span>hello@nexusplatform.io</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">⚡</span>
+              <span>24hr response guarantee</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🌐</span>
+              <span>Global infrastructure, local support</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Jane Smith" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Work Email</label>
+                <input type="email" id="email" placeholder="jane@company.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="company">Company</label>
+              <input type="text" id="company" placeholder="Acme Corp" />
+            </div>
+            <div class="form-group">
+              <label for="interest">What are you building?</label>
+              <select id="interest">
+                <option value="">Select a use case...</option>
+                <option>AI Chatbot / Assistant</option>
+                <option>Document Intelligence</option>
+                <option>Recommendation Engine</option>
+                <option>Fraud Detection</option>
+                <option>Custom Fine-Tuning</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Tell us more</label>
+              <textarea id="message" rows="4" placeholder="Describe your project, scale, and timeline..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width" id="submitBtn">
+              <span id="btnText">Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form-note">No spam. No sales calls unless you want them.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">NX<span>VS</span></a>
+          <p>AI infrastructure for teams that ship.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Twitter/X">𝕏</a>
+            <a href="#" aria-label="GitHub">⌥</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Platform</h4>
+            <a href="#">Orchestration</a>
+            <a href="#">Inference</a>
+            <a href="#">Vector DB</a>
+            <a href="#">Fine-Tuning</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About</a>
+            <a href="#">Careers</a>
+            <a href="#">Blog</a>
+            <a href="#">Press</a>
+          </div>
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <a href="#">Documentation</a>
+            <a href="#">API Reference</a>
+            <a href="#">Status</a>
+            <a href="#">Changelog</a>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Security</a>
+            <a href="#">Compliance</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 NEXUS Platform Inc. All rights reserved.</span>
+        <span class="footer-status">
+          <span class="status-dot"></span>
+          All systems operational
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
